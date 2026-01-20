@@ -10,3 +10,5 @@
 4. Listaa haarat
 ## Osio 3
 1. Pyyntö yhdistää muutokset pääteokseen. Sitä käytetään esim. ryhmä hommissa.
+## Osio 4
+1. Github on etäarkisto, jossa voit säilyttää tekemiäsi töitä. Github eroaa gitistä niin, että git on paikallinen ja github etä.
