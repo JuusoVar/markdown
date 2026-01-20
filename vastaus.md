@@ -8,3 +8,5 @@
 2. Tarkistaa gitin tilan
 3. Siirtyy diipadaapa haaraan
 4. Listaa haarat
+## Osio 3
+1. Pyyntö yhdistää muutokset pääteokseen. Sitä käytetään esim. ryhmä hommissa.
